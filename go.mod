@@ -5,7 +5,7 @@ go 1.18
 require (
 	github.com/samber/lo v1.53.0
 	github.com/stretchr/testify v1.12.1
-	go.uber.org/goleak v1.2.1
+	go.uber.org/goleak v1.3.0
 	golang.org/x/sync v0.11.0
 )
 
